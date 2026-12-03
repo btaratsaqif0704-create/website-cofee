@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMBRÉ — Specialty Coffee &amp; Slow Bar Atelier</title>
+  <meta name="description" content="OMBRÉ adalah ruang kopi kelas atas berkonsep gelap minimalis di Senopati, Jakarta. Menyajikan micro-lot single origin, ekstraksi presisi, dan pengalaman slow bar omakase." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="OMBRÉ Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1"/>
+            <path d="M12 2.5C15.5 6.5 15.5 17.5 12 21.5" stroke="#C69C6D" stroke-width="1"/>
+            <circle cx="12" cy="12" r="2" fill="#C69C6D"/>
+          </svg>
+        </span>
+        <span class="brand-text">OMBRÉ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="#filosofi">Filosofi</a>
+        <a href="#menu">Kurasi Menu</a>
+        <a href="#slow-bar">Slow Bar</a>
+        <a href="#atelier">Atelier</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="bag-trigger" id="bagTrigger" type="button" aria-label="Buka Tas Pesanan">
+          <span>Pesanan</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <a href="#reservasi" class="btn-outline-sm">Reservasi</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Buka Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#filosofi" class="mobile-link">Filosofi</a>
+      <a href="#menu" class="mobile-link">Kurasi Menu</a>
+      <a href="#slow-bar" class="mobile-link">Slow Bar</a>
+      <a href="#atelier" class="mobile-link">Atelier</a>
+      <a href="#reservasi" class="mobile-link accent">Reservasi Meja</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img src="assets/hero-espresso.jpg" alt="Ekstraksi espresso OMBRÉ ke dalam cangkir keramik gelap di atas batu basalt" class="hero-img" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-meta reveal">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span class="mono-label">SENOPATI, JAKARTA &nbsp;·&nbsp; ROASTERY &amp; SLOW BAR</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Kesunyian dalam<br />
+          <em>Setiap Ekstraksi.</em>
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Ruang kontemplatif untuk penikmat kopi serius. Biji <em>micro-lot</em> pilihan disangrai dalam jumlah terbatas, diseduh dengan presisi suhu dan kimia air untuk menghadirkan kejernihan rasa yang murni.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#menu" class="btn-primary">Jelajahi Kurasi</a>
+          <a href="#reservasi" class="btn-ghost">Reservasi Slow Bar</a>
+        </div>
+
+        <div class="hero-footer-bar reveal">
+          <div class="hero-stat">
+            <span class="mono-label muted">SEDANG DISEDUH</span>
+            <span class="stat-val">Panama Esmeralda Geisha — Lot 04</span>
+          </div>
+          <div class="hero-stat">
+            <span class="mono-label muted">PROFIL AIR</span>
+            <span class="stat-val">68 ppm · 93.0°C · pH 7.1</span>
+          </div>
+          <a href="#filosofi" class="scroll-cue" aria-label="Gulir ke bawah">
+            <span class="mono-label">GULIR</span>
+            <span class="scroll-line"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Ticker Strip -->
+    <div class="spec-strip" aria-hidden="true">
+      <div class="container spec-strip-inner">
+        <span>SINGLE ESTATE MICRO-LOTS</span>
+        <span class="sep">◆</span>
+        <span>SMALL-BATCH PROBAT ROASTING</span>
+        <span class="sep">◆</span>
+        <span>OMAKASE POUR-OVER COUNTER</span>
+        <span class="sep">◆</span>
+        <span>HANDCRAFTED BOTANICAL ELIXIRS</span>
+      </div>
+    </div>
+
+    <!-- Filosofi & Atelier Architecture -->
+    <section class="section philosophy" id="filosofi">
+      <div class="container">
+        <div class="split-editorial">
+          <div class="editorial-copy reveal">
+            <span class="section-eyebrow">01 — FILOSOFI KAMI</span>
+            <h2 class="section-title">
+              Arsitektur Gelap.<br />
+              <em>Kejernihan Rasa.</em>
+            </h2>
+            <p class="lead-paragraph">
+              Di OMBRÉ, kegelapan bukanlah ketiadaan cahaya—melainkan bingkai yang menajamkan indra. Tanpa kebisingan visual, aroma bergamot, kakao panggang, dan bunga melati dari setiap cangkir menjadi pusat perhatian sepenuhnya.
+            </p>
+            <p class="body-paragraph">
+              Setiap panen dikurasi langsung dari perkebunan dataran tinggi yang menjunjung transparansi ekologis. Kami memanggang secara presisi untuk mempertahankan karakter <em>terroir</em> asli, lalu menyajikannya di atas meja batu basalt dan kayu oak asap yang tenang.
+            </p>
+
+            <div class="metrics-row">
+              <div class="metric-item">
+                <span class="metric-number">18.5<small>g</small></span>
+                <span class="mono-label muted">DOSIS PRESISI</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-number">9.0<small>bar</small></span>
+                <span class="mono-label muted">TEKANAN MODBAR</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-number">42<small>m²</small></span>
+                <span class="mono-label muted">KAPASITAS INTIM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-visual reveal" id="atelier">
+            <figure class="frame-card">
+              <img src="assets/atelier-interior.jpg" alt="Interior bar kopi minimalis gelap OMBRÉ dengan batu slate dan pencahayaan kuningan hangat" loading="lazy" />
+              <figcaption class="frame-caption">
+                <span class="mono-label">ATELIER SENOPATI</span>
+                <span>Batu Basalt · Oak Asap · Pencahayaan Kuningan Hangat</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">02 — KURASI MENU</span>
+            <h2 class="section-title">Sajian Khas <em>&amp;</em> Musiman</h2>
+          </div>
+          <p class="section-aside">
+            Diracik sesuai pesanan dengan standar ekstraksi tunggal. Pilih sajian untuk melihat detail profil rasa atau tambahkan ke daftar pesanan Anda.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="menu-filters" role="tablist" aria-label="Kategori Menu">
+          <button class="filter-tab active" data-category="all" role="tab" aria-selected="true">Semua Kurasi</button>
+          <button class="filter-tab" data-category="espresso" role="tab" aria-selected="false">Espresso Bar</button>
+          <button class="filter-tab" data-category="manual" role="tab" aria-selected="false">Manual Brew</button>
+          <button class="filter-tab" data-category="elixir" role="tab" aria-selected="false">Signature Elixir</button>
+          <button class="filter-tab" data-category="pastry" role="tab" aria-selected="false">Artisan Pastry</button>
+        </div>
+
+        <!-- Signature Visual Spotlights -->
+        <div class="spotlight-grid reveal">
+          <article class="spotlight-card">
+            <div class="spotlight-img-wrap">
+              <img src="assets/signature-elixir.jpg" alt="Noir Tonic Elixir dengan espresso dingin dan rosemary bakar" loading="lazy" />
+            </div>
+            <div class="spotlight-body">
+              <div class="spotlight-top">
+                <span class="mono-label accent-text">SIGNATURE ELIXIR · NO. 01</span>
+                <span class="price-tag">Rp 78.000</span>
+              </div>
+              <h3>Noir Smoke &amp; Yuzu Tonic</h3>
+              <p>Double ristretto Ethiopia Guji di atas es kristal ukir tangan, infusi yuzu Jepang, quinine botani, dan asap rosemary panggang.</p>
+              <button class="btn-add-inline" data-id="elixir-noir-yuzu" type="button">+ Tambah ke Pesanan</button>
+            </div>
+          </article>
+
+          <article class="spotlight-card">
+            <div class="spotlight-img-wrap">
+              <img src="assets/pourover-craft.jpg" alt="Penyajian manual brew V60 keramik hitam di atas nampan kayu" loading="lazy" />
+            </div>
+            <div class="spotlight-body">
+              <div class="spotlight-top">
+                <span class="mono-label accent-text">SLOW BAR · SINGLE ORIGIN</span>
+                <span class="price-tag">Rp 115.000</span>
+              </div>
+              <h3>Panama Esmeralda Geisha</h3>
+              <p>Diseduh dengan V60 keramik hitam pada 92°C. Menampilkan aroma melati putih, persik kuning, dan madu liar yang panjang.</p>
+              <button class="btn-add-inline" data-id="manual-panama-geisha" type="button">+ Tambah ke Pesanan</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Menu Grid -->
+        <div class="menu-grid" id="menuGrid" aria-live="polite">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Slow Bar & Single Origin Explorer -->
+    <section class="section slow-bar" id="slow-bar">
+      <div class="container">
+        <div class="slow-bar-panel reveal">
+          <div class="slow-bar-left">
+            <span class="section-eyebrow">03 — SLOW BAR &amp; ROASTERY</span>
+            <h2 class="section-title">Eksplorasi <em>Micro-Lot</em></h2>
+            <p class="body-paragraph">
+              Setiap dua minggu, kepala roaster kami memilih tiga lot eksklusif dalam jumlah terbatas. Pilih biji di bawah untuk meninjau profil sensorik dan resep seduh kami.
+            </p>
+
+            <div class="origin-tabs" id="originTabs" role="tablist" aria-label="Pilihan Micro-Lot">
+              <button class="origin-tab active" data-origin="panama" role="tab" aria-selected="true">
+                <span class="origin-code">LOT 04</span>
+                <span class="origin-name">Panama Boquete Geisha</span>
+              </button>
+              <button class="origin-tab" data-origin="ethiopia" role="tab" aria-selected="false">
+                <span class="origin-code">LOT 09</span>
+                <span class="origin-name">Ethiopia Guji Hambela</span>
+              </button>
+              <button class="origin-tab" data-origin="gayo" role="tab" aria-selected="false">
+                <span class="origin-code">LOT 12</span>
+                <span class="origin-name">Aceh Pantan Musara</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="slow-bar-right" id="originDetail">
+            <!-- Populated dynamically via app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation & Private Tasting -->
+    <section class="section reservation-section" id="reservasi">
+      <div class="container">
+        <div class="reservation-grid">
+          <div class="reservation-info reveal">
+            <span class="section-eyebrow">04 — PENGALAMAN PRIBADI</span>
+            <h2 class="section-title">
+              Reservasi Meja<br />
+              <em>&amp;</em> Omakase Tasting
+            </h2>
+            <p class="lead-paragraph">
+              Untuk menjaga ketenangan atmosfer, bar Slow Tasting kami hanya menampung 8 tamu per sesi. Reservasi disarankan terutama untuk sesi sore dan akhir pekan.
+            </p>
+
+            <div class="atelier-details">
+              <div class="detail-block">
+                <span class="mono-label muted">LOKASI ATELIER</span>
+                <p>Jl. Suryo No. 42, Senopati<br />Kebayoran Baru, Jakarta Selatan</p>
+              </div>
+              <div class="detail-block">
+                <span class="mono-label muted">JAM OPERASIONAL</span>
+                <p>Selasa – Jumat &nbsp;·&nbsp; 08.00 – 22.00<br />Sabtu – Minggu &nbsp;·&nbsp; 07.30 – 23.00</p>
+              </div>
+              <div class="detail-block">
+                <span class="mono-label muted">KONTAK LANGSUNG</span>
+                <p>concierge@ombrecoffee.id<br />+62 21 5550 8842</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reservation-card reveal">
+            <form id="reservationForm" class="res-form" novalidate>
+              <div class="form-header">
+                <span class="mono-label accent-text">FORMULIR RESERVASI</span>
+                <h3>Amankan Sesi Anda</h3>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="resName">Nama Lengkap</label>
+                  <input type="text" id="resName" name="name" placeholder="mis. Arya Pratama" required />
+                </div>
+                <div class="field">
+                  <label for="resPhone">Nomor WhatsApp</label>
+                  <input type="tel" id="resPhone" name="phone" placeholder="+62 812 xxxx xxxx" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="resDate">Tanggal Kunjungan</label>
+                  <input type="date" id="resDate" name="date" required />
+                </div>
+                <div class="field">
+                  <label for="resTime">Waktu Sesi</label>
+                  <select id="resTime" name="time">
+                    <option value="09:00">09.00 — Morning Clarity</option>
+                    <option value="13:00">13.00 — Afternoon Pour</option>
+                    <option value="16:30" selected>16.30 — Golden Hour</option>
+                    <option value="19:30">19.30 — Nocturne Bar</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="resGuests">Jumlah Tamu</label>
+                  <select id="resGuests" name="guests">
+                    <option value="1 Orang">1 Orang (Solo Counter)</option>
+                    <option value="2 Orang" selected>2 Orang</option>
+                    <option value="4 Orang">4 Orang (Private Table)</option>
+                    <option value="6 Orang">6 Orang (Omakase Room)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="resExperience">Pengalaman</label>
+                  <select id="resExperience" name="experience">
+                    <option value="Espresso Lounge">Espresso Lounge</option>
+                    <option value="Omakase Coffee Flight (3 Courses)">Omakase Flight (3 Saji)</option>
+                    <option value="Private Cupping Session">Private Cupping</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary full-width">Konfirmasi Reservasi</button>
+              <p class="form-note" id="resFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <span class="brand-text">OMBRÉ</span>
+        <p>Specialty Coffee, Micro-Roastery &amp; Contemplative Slow Bar.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <span class="mono-label muted">NAVIGASI</span>
+          <a href="#filosofi">Filosofi</a>
+          <a href="#menu">Kurasi Menu</a>
+          <a href="#slow-bar">Slow Bar</a>
+          <a href="#reservasi">Reservasi</a>
+        </div>
+        <div>
+          <span class="mono-label muted">ATELIER</span>
+          <span>Senopati, Jakarta</span>
+          <span>Selasa – Minggu</span>
+          <span>Valet Tersedia</span>
+        </div>
+        <div>
+          <span class="mono-label muted">IKUTI KAMI</span>
+          <a href="#reservasi">Instagram @ombre.atelier</a>
+          <a href="#reservasi">Journal &amp; Origins</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark" aria-hidden="true">OMBRÉ</div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 OMBRÉ Atelier Jakarta. Seluruh hak cipta dilindungi.</span>
+      <span class="mono-label muted">CRAFTED IN OBSIDIAN &amp; CREMA</span>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Tas Pesanan" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="mono-label accent-text">PESANAN ATELIER</span>
+        <h3>Kurasi Pilihan Anda</h3>
+      </div>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Tutup Tas Pesanan">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="bagItems">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="pickup-mode">
+        <span class="mono-label muted">METODE PENYAJIAN</span>
+        <div class="mode-pills" id="pickupModes">
+          <button type="button" class="mode-pill active" data-mode="Nikmati di Atelier">Nikmati di Atelier</button>
+          <button type="button" class="mode-pill" data-mode="Ambil Sendiri (15 Menit)">Ambil (15m)</button>
+        </div>
+      </div>
+
+      <div class="subtotal-row">
+        <span>Total Estimasi</span>
+        <strong id="bagTotal">Rp 0</strong>
+      </div>
+
+      <button type="button" class="btn-primary full-width" id="checkoutBtn" disabled>Kirim Pesanan ke Bar</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
